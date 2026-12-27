@@ -1,18 +1,18 @@
 # REPLICATION README
 
-**Last updated:** December 25, 2026
+**Last updated:** December 26, 2026
 
 **Author:** John McIntire
 
 **Paper:** How do time, gender, air quality, temperature and coaching affect distance running performance in California adolescents?
 
-**Repository:** https://github.com/JMcIntireTangier/NEW-REPOSITORY-NAME
+**Repository:** https://github.com/JMcIntireTangier/running_replication_26
 
 ---
 
 ## AI assistance
 
-This replication package was developed with the assistance of DeepSeek (https://chat.deepseek.com). The full conversation log is available in `doc/conversation_with_DeepSeek_April2026.txt` (or as PDF in the same folder).
+This replication package was developed with the assistance of DeepSeek (https://chat.deepseek.com).
 
 The AI helped with:
 - Coding advice (R, fixest, modelsummary, flextable)
@@ -26,7 +26,7 @@ The AI helped with:
 
 ## Files to exclude (not delete)
 
-`MAKE_REPLIC_PACKAGE_5.R` copies only the files it lists into a new folder, `replication_package_2026`. Create the new GitHub repository from that folder. The files below stay in the project folder and are not copied. They are superseded, or they are working files the article does not read.
+`MAKE_REPLIC_PACKAGE_6.R` copies only the files it lists into a new folder, `replication_package_2026`. Create the new GitHub repository from that folder. The files below stay in the project folder and are not copied. They are superseded, or they are working files the article does not read.
 
 **Race files**
 - RUN_F_WP_V2.RDS to RUN_F_WP_V10.RDS
@@ -48,12 +48,12 @@ The AI helped with:
 - 4B_RENDER_FIGURES.R, _2 and _3
 - TEST_ESTIMATION.R, _2 and _3
 - N_DESCRIBE_REGR.R, RUN_MODELS_TO_2026.R
-- MAKE_REPLIC_PACKAGE.R and _2 to _4
+- MAKE_REPLIC_PACKAGE.R and _2 to _5
 
 **Article and supplement**
 - MARKDOWN_RUNNING_CA.Rmd and _2 to _7; SUPPLEMENTARY.Rmd and _2 to _5
 - The Word files knitted from them, RUNNING_CA.docx and RUNNING_CA_2.docx to RUNNING_CA_7.docx
-- README.txt, README_2.txt, README_3.txt, README_4.txt, and all README_*.md and SENTENCES_*.md files
+- README.txt, README_2.txt, README_3.txt, README_4.txt, README_5.txt, and all README_*.md and SENTENCES_*.md files
 
 **Files that built the race data**
 - Scripts numbered 00 to 18D (for example 01_, 05_, 14A_, 18D_), the Python (.py) files, JOIN_*.RDS, META_*.RDS, and all .csv files
@@ -66,11 +66,11 @@ Do not exclude 0A_FUNCTIONS_WP.R, 0B_FUNCTIONS_MTSAC.R, 0C_SETUP_AIR_QUALITY.R, 
 
 ## Files in this package
 
-- Text: MARKDOWN_RUNNING_CA_8.Rmd, SUPPLEMENTARY_6.Rmd, RUNNING_CA_8.docx, SUPPLEMENTARY_6.docx, README_5.txt
+- Text: MARKDOWN_RUNNING_CA_8.Rmd, SUPPLEMENTARY_6.Rmd, RUNNING_CA_8.docx, SUPPLEMENTARY_6.docx, README_6.txt
 - Race data: RUN_F_WP_V11.RDS, RUN_M_WP_V8.RDS, RUN_F_MTSAC_V12.RDS, RUN_M_MTSAC_V10.RDS, RUN_F_BJ_V1.RDS, RUN_M_BJ_V1.RDS
 - Monitoring data to 2023: SEND_MTSAC_AQI_PM25_DAILY.RDS, SEND_MTSAC_OZONE_HOURLY_LT.RDS, SEND_MTSAC_TEMPER_HOURLY_LT.RDS, SEND_WP_AQI_PM25_DAILY.RDS, SEND_WP_OZONE_HOURLY_LT.RDS, SEND_WP_TEMPER_HOURLY_LT.RDS
 - Saved results: LIST_REG_DND_6_2026.RDS (Table 8)
-- Code: LIBRARIES_ARTICLE.R, SETTINGS_6.R, PALETTES_ARTICLE.R, 0A_FUNCTIONS_WP.R, 0B_FUNCTIONS_MTSAC.R, 0C_SETUP_AIR_QUALITY.R, 0D_MATCH_WP_MTSAC_2.R, 1A_RUN_FEMALE_WP_2.R, 1B_RUN_MALE_WP_2.R, 1C_TEXT_INSERT_WP_2.R, 2A_RUN_FEMALE_MTSAC_3.R, 2B_RUN_MALE_MTSAC_3.R, 2C_TEXT_INSERT_MTSAC_2.R, 3A_COMPARE_WP_MTSAC_4.R, 4A_RENDER_TABLES_6.R, 4B_RENDER_FIGURES_4.R, 5A_RUN_BELLJEFF.R, TEST_ESTIMATION_4.R, MAKE_REPLIC_PACKAGE_5.R
+- Code: LIBRARIES_ARTICLE.R, SETTINGS_6.R, PALETTES_ARTICLE.R, 0A_FUNCTIONS_WP.R, 0B_FUNCTIONS_MTSAC.R, 0C_SETUP_AIR_QUALITY.R, 0D_MATCH_WP_MTSAC_2.R, 1A_RUN_FEMALE_WP_2.R, 1B_RUN_MALE_WP_2.R, 1C_TEXT_INSERT_WP_2.R, 2A_RUN_FEMALE_MTSAC_3.R, 2B_RUN_MALE_MTSAC_3.R, 2C_TEXT_INSERT_MTSAC_2.R, 3A_COMPARE_WP_MTSAC_4.R, 4A_RENDER_TABLES_6.R, 4B_RENDER_FIGURES_4.R, 5A_RUN_BELLJEFF.R, TEST_ESTIMATION_4.R, MAKE_REPLIC_PACKAGE_6.R
 - Word template and references: running_template_A.docx, nature-communications.csl, running_references.bib
 - session_info.txt
 
@@ -141,8 +141,8 @@ Do not exclude 0A_FUNCTIONS_WP.R, 0B_FUNCTIONS_MTSAC.R, 0C_SETUP_AIR_QUALITY.R, 
 To replicate this paper, run in your terminal:
 
 ```bash
-git clone https://github.com/JMcIntireTangier/NEW-REPOSITORY-NAME.git
-cd NEW-REPOSITORY-NAME
+git clone https://github.com/JMcIntireTangier/running_replication_26.git
+cd running_replication_26
 ```
 
 ## Important note for RStudio users
